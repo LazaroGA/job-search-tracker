@@ -20,4 +20,4 @@ React + TypeScript frontend; .NET 10 Lambda API and workers; AWS Cognito, API Ga
 
 ## Before implementation
 
-Please review the feature specification and confirm the open decisions listed in `research.md` and `spec.md`, especially initial countries/job sources, registration policy, document retention/limits, AI scope, deployment region, and repository settings.
+Please review the feature specification and confirm the open decisions listed in `research.md` and `spec.md`, especially initial countries/job sources, registration policy, document retention/limits, AI scope, and deployment region.

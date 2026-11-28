@@ -68,7 +68,7 @@ Never expose provider secrets, S3 object keys, internal error traces, or another
 
 ## Delivery sequence
 
-1. Resolve geography, first job sources, registration policy, document limits/retention, AI decision, AWS region, and repository visibility.
+1. Resolve geography, first job sources, registration policy, document limits/retention, AI decision, and AWS region.
 2. Define DynamoDB access patterns, API contracts, authorization matrix, and source-provider compliance notes.
 3. Create infrastructure and deploy a minimal authenticated shell to a non-production environment.
 4. Implement manual application and interview workflows, list/kanban, and private resume handling.

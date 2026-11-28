@@ -69,4 +69,3 @@ Before any public deployment:
 3. Whether a public visitor can self-register immediately or access should initially be invitation-only.
 4. Resume file size limit and retention/deletion expectations.
 5. Whether AI-assisted matching is in the first release or remains deferred.
-6. GitHub repository visibility and final repository name.

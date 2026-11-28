@@ -10,7 +10,7 @@
 - [ ] T004 Set resume size/type limit, account deletion behavior, and retention/deletion schedule.
 - [ ] T005 Decide whether AI relevance analysis is deferred or included; if included, approve region, model, data sent, usage cap, and cost alert.
 - [ ] T006 Confirm AWS deployment region, low/expected/high usage assumptions, and cost alert thresholds.
-- [ ] T007 Confirm repository name and visibility; define GitHub organization/account ownership and default branch.
+- [x] T007 Create public repository `LazaroGA/job-search-tracker` on `main` for the portfolio project.
 - [ ] T008 Define and review API contracts, DynamoDB access patterns, authorization matrix, and status ranking.
 
 ## Phase 1 — Project foundation and deployment
