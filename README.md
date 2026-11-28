@@ -8,6 +8,7 @@ Portfolio application for tracking job applications and reviewing job leads from
 
 ## Specification artifacts
 
+- [Initial product prompt](<initial prompt.md>)
 - [Project constitution](.specify/memory/constitution.md)
 - [Technology research](specs/001-job-search-tracker/research.md)
 - [Feature specification](specs/001-job-search-tracker/spec.md)
